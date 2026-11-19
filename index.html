@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="night" data-accent="emerald">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="بیان قرآن — تلاوت، ترجمه و تفسیر قرآن کریم در تجربه‌ای شیشه‌ای، آرام و زنده." />
+    <meta name="theme-color" content="#04120f" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&family=Amiri+Quran&family=Amiri:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>بیان قرآن | تلاوت، ترجمه و تفسیر</title>
+    <script>
+      // apply the saved shell before first paint to avoid a theme flash
+      try {
+        var s = JSON.parse(localStorage.getItem("bq:settings") || "{}");
+        var r = document.documentElement;
+        if (s.theme) r.dataset.theme = s.theme;
+        if (s.accent) r.dataset.accent = s.accent;
+        if (s.arSize) r.style.setProperty("--ar-size", s.arSize + "px");
+        if (s.trSize) r.style.setProperty("--tr-size", s.trSize + "px");
+        if (s.leading) r.style.setProperty("--ar-leading", String(s.leading));
+        if (typeof s.glow === "number") r.style.setProperty("--glow", String(s.glow / 100));
+        if (typeof s.pattern === "number")
+          r.style.setProperty("--pattern", String((s.pattern / 100) * (s.ornaments === false ? 0 : 1)));
+        if (typeof s.glass === "number")
+          r.style.setProperty("--glass-alpha", String((s.glass / 100) * (s.theme === "dawn" ? 0.95 : 0.16)));
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta && s.theme === "dawn") meta.setAttribute("content", "#f3ede0");
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
