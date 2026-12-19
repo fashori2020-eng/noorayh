@@ -3,6 +3,7 @@ import { AppProvider, useApp } from "@/lib/store";
 import Background from "@/components/Background";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import PrayerTimes from "@/components/PrayerTimes";
 import Reader from "@/components/Reader";
 import SearchSection from "@/components/SearchSection";
 import Bookmarks from "@/components/Bookmarks";
@@ -99,6 +100,7 @@ function Shell() {
       <Header onOpenPalette={() => setPalette(true)} />
       <main className={cn(current ? "pb-36" : "pb-10")}>
         <Hero />
+        <PrayerTimes />
         <Reader />
         <SearchSection />
         <Bookmarks />
