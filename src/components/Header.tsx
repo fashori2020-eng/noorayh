@@ -6,6 +6,7 @@ import { cn } from "@/utils/cn";
 
 const LINKS = [
   { id: "home", label: "خانه" },
+  { id: "prayer", label: "اوقات نماز" },
   { id: "reader", label: "قرائت" },
   { id: "search", label: "جست‌وجو" },
   { id: "bookmarks", label: "نشان‌ها" },

@@ -120,13 +120,13 @@ export function Footer() {
             و ما از قرآن آنچه را که برای مؤمنان شفا و رحمت است نازل می‌کنیم. — اسراء، آیهٔ ۸۲
           </p>
           <div className="flex flex-wrap items-center justify-center gap-2">
-            {["home", "reader", "search", "bookmarks", "khatm", "about"].map((id, i) => (
+            {["home", "prayer", "reader", "search", "bookmarks", "khatm", "about"].map((id, i) => (
               <button
                 key={id}
                 className="chip"
                 onClick={() => document.getElementById(id)?.scrollIntoView({ behavior: "smooth" })}
               >
-                {["خانه", "قرائت", "جست‌وجو", "نشان‌ها", "ختم قرآن", "درباره"][i]}
+                {["خانه", "اوقات نماز", "قرائت", "جست‌وجو", "نشان‌ها", "ختم قرآن", "درباره"][i]}
               </button>
             ))}
           </div>
